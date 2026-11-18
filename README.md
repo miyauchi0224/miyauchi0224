@@ -19,8 +19,22 @@
 
 #### Kaggle バッジ
 
-[![Python Coder](https://img.shields.io/badge/Kaggle-Python%20Coder-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/miyauchihitoshi)
+[![1 Year on Kaggle](https://img.shields.io/badge/Kaggle-1%20Year%20on%20Kaggle-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/miyauchihitoshi)
+[![2 Years on Kaggle](https://img.shields.io/badge/Kaggle-2%20Years%20on%20Kaggle-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/miyauchihitoshi)
+[![5 Years on Kaggle](https://img.shields.io/badge/Kaggle-5%20Years%20on%20Kaggle-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/miyauchihitoshi)
+[![Competitor](https://img.shields.io/badge/Kaggle-Competitor-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/miyauchihitoshi)
 [![Getting Started Competitor](https://img.shields.io/badge/Kaggle-Getting%20Started%20Competitor-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/miyauchihitoshi)
+[![Playground Competitor](https://img.shields.io/badge/Kaggle-Playground%20Competitor-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/miyauchihitoshi)
+[![Code Submitter](https://img.shields.io/badge/Kaggle-Code%20Submitter-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/miyauchihitoshi)
+[![Python Coder](https://img.shields.io/badge/Kaggle-Python%20Coder-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/miyauchihitoshi)
+[![Code Uploader](https://img.shields.io/badge/Kaggle-Code%20Uploader-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/miyauchihitoshi)
+[![API Notebook Creator](https://img.shields.io/badge/Kaggle-API%20Notebook%20Creator-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/miyauchihitoshi)
+[![Colab Coder](https://img.shields.io/badge/Kaggle-Colab%20Coder-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/miyauchihitoshi)
+[![Code Tagger](https://img.shields.io/badge/Kaggle-Code%20Tagger-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/miyauchihitoshi)
+[![Kaggle Community Member](https://img.shields.io/badge/Kaggle-Kaggle%20Community%20Member-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/miyauchihitoshi)
+[![Collector](https://img.shields.io/badge/Kaggle-Collector-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/miyauchihitoshi)
+[![Vampire](https://img.shields.io/badge/Kaggle-Vampire-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/miyauchihitoshi)
+[![7 Day Login Streak](https://img.shields.io/badge/Kaggle-7%20Day%20Login%20Streak-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/miyauchihitoshi)
 
 #### 主なリポジトリ
 | リポジトリ | 内容 |
